@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generator": "linux.do Archiver Tampermonkey",
+  "topic": {
+    "topicId": 3316971,
+    "slug": "topic",
+    "url": "https://linux.do/t/topic/3316971",
+    "title": "【皮皮公司codr站】今天公司开会我绷不住了！",
+    "currentVersionId": "v1",
+    "currentHash": "29a607b45fa561dd21d7d9391cc98c5d0efdebf7deb8e5c1a73692aa7e72cce0",
+    "postCount": 28,
+    "missingPostNumbers": [],
+    "capture": {
+      "source": "api",
+      "capturedAt": "2026-12-07T08:17:13.536Z",
+      "capturedPostCount": 28,
+      "completeness": "complete",
+      "expectedPostCount": 28,
+      "unresolvedPostIds": []
+    }
+  },
+  "versions": [
+    {
+      "id": "v1",
+      "topicId": 3316971,
+      "sourceUrl": "https://linux.do/t/topic/3316971",
+      "archivedAt": "2026-12-07T08:17:13.539Z",
+      "contentHash": "29a607b45fa561dd21d7d9391cc98c5d0efdebf7deb8e5c1a73692aa7e72cce0",
+      "postCount": 28,
+      "missingPostNumbers": [],
+      "capture": {
+        "source": "api",
+        "capturedAt": "2026-12-07T08:17:13.536Z",
+        "capturedPostCount": 28,
+        "completeness": "complete",
+        "expectedPostCount": 28,
+        "unresolvedPostIds": []
+      },
+      "changeSummary": {
+        "type": "snapshot",
+        "message": "Archived 28 visible posts with 0 missing floors."
+      }
+    }
+  ],
+  "diffs": []
+}
